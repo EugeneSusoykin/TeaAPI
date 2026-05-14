@@ -72,7 +72,7 @@ TeaAPI/
 Клонировать репозиторий и запустить сервер:
 
 ```bash
-git clone https://github.com/<user>/tea-api.git
+git clone https://github.com/EugeneSusoykin/TeaAPI
 cd tea-api
 npm start
 ```

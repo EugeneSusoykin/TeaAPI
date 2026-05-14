@@ -1,4 +1,9 @@
 [
+  { "slug": "white", "name": "Белый чай", "color": "#D9CBA0" },
+  { "slug": "green", "name": "Зелёный чай", "color": "#7BA05B" },
+  { "slug": "yellow", "name": "Жёлтый чай", "color": "#E0C200" },
+  { "slug": "oolong", "name": "Улун", "color": "#B57A3A" },
   { "slug": "red", "name": "Красный чай", "color": "#8B3A3A" },
-  { "slug": "white", "name": "Белый чай", "color": "#D9CBA0" }
+  { "slug": "shu-puer", "name": "Шу Пуэр", "color": "#4A2C1A" },
+  { "slug": "shen-puer", "name": "Шен Пуэр", "color": "#5C7A3A" }
 ]
